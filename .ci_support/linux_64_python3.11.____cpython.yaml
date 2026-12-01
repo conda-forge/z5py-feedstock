@@ -21,7 +21,7 @@ cxx_compiler_version:
 docker_image:
 - quay.io/condaforge/linux-anvil-x86_64:alma10
 libdeflate:
-- '1.26'
+- '1.27'
 liblzma_devel:
 - '5'
 lz4_c:
