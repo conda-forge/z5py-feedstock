@@ -15,7 +15,7 @@ cxx_compiler:
 cxx_compiler_version:
 - '2022'
 libdeflate:
-- '1.26'
+- '1.27'
 liblzma_devel:
 - '5'
 lz4_c:
